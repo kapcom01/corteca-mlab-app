@@ -2,20 +2,9 @@
 
 ## Clone the repository
 
-### Clone mlab with submodules
-
-```shell
-git clone --recurse-submodules https://github.com/nokia/corteca-mlab-app.git
-```
-
-### Add submodules after cloning
-
-In case of cloning the repository without `--recurse-submodules` you can should do:
-
 ```shell
 git clone https://github.com/nokia/corteca-mlab-app.git
 cd corteca-mlab-app
-git submodule update --init --recursive
 ```
 
 ## Create the container

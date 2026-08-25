@@ -25,7 +25,8 @@ $(BIN_PATH)/ndt7-client: $(PATHS)
 	@echo "Building $@"
 	@echo $(BUILD_PATH)
 	go env
-	cd ndt7-client-go && go build -buildvcs=false $(GO_EXTRA_FLAGS) -o $@ ./cmd/ndt7-client
+	go install github.com/m-lab/ndt7-client-go/cmd/ndt7-client@v0.8.0
+	mv /root/go/bin/ndt7-client $@
 
 $(BIN_PATH)/mlabs-nokia: $(PATHS)
 	@echo "Building $@..."

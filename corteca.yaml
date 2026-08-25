@@ -8,7 +8,7 @@ app:
     - ca-certificates
   duid: 1c4f86b1-35ec-5a2c-997a-f1fa9271b8bf
   name: mlabs-speedtest
-  version: 3.0.2
+  version: 3.0.3
   entrypoint:
     - /bin/mlabs-nokia
   runtime:
